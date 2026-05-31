@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "medical_bill_dispute": "./graph.py:graph"
+  },
+  "env": ".env"
+}

@@ -1,0 +1,80 @@
+HEALTH INSURANCE CLAIM FORM (CMS-1500)
+============================================================
+BILLING PROVIDER:     New England Orthopedic Surgeons, PC
+                      1200 Washington Street, Suite 400
+                      Newton, MA 02462
+                      NPI: 1234567890
+                      Tax ID: 04-9876543
+                      Phone: (617) 555-0192
+
+PATIENT INFORMATION
+Patient Name:         Johnson, Mary E.
+Date of Birth:        08/14/1961
+Sex:                  F
+Address:              88 Birchwood Lane, Newton, MA 02458
+Phone:                (617) 555-3847
+Account No:           PAT-2026-44921
+
+INSURED INFORMATION
+Insured Name:         Johnson, Mary E.
+Insurance Plan:       BlueCross BlueShield of Massachusetts PPO Select
+Member ID:            XEA900112233
+Group Number:         GRP-44821
+Relationship:         Self
+
+CLAIM INFORMATION
+Date of Current Illness/Injury: 03/18/2026
+Place of Service:     21 (Inpatient Hospital)
+Facility:             Newton-Wellesley Hospital
+Referring Provider:   Dr. Patricia Nguyen, MD (NPI: 0987654321)
+Prior Auth Number:    AUTH-2026-KNE-00451
+
+------------------------------------------------------------
+BOX 21 - DIAGNOSIS CODES (ICD-10-CM)
+------------------------------------------------------------
+A. M17.11    Primary osteoarthritis, right knee
+B. M25.361   Stiffness of right knee
+C.
+D.
+
+------------------------------------------------------------
+BOX 24 - SERVICE LINE ITEMS
+------------------------------------------------------------
+
+Line  Date of    POS  CPT/HCPCS   Modifier  Diag    Charges    Units
+      Service         Code                  Pointer
+----  ---------  ---  ----------  --------  ------  ---------  -----
+1     03/18/26   21   27447                 A,B     $35,800.00   1
+      Description: Total Knee Arthroplasty, Bilateral
+
+2     03/18/26   21   00470                 A       $4,200.00    1
+      Description: Anesthesia for knee arthroplasty procedures
+
+3     03/18/26   21   A4570                 A       $1,960.00    1
+      Description: Splint, surgical knee immobilizer
+
+4     03/18/26   21   99233                 A       $890.00      1
+      Description: Subsequent hospital inpatient care, moderate complexity
+
+------------------------------------------------------------
+BILLING SUMMARY
+------------------------------------------------------------
+Total Charges:                         $42,850.00
+Amount Paid by Insurance:              $34,081.00
+Contractual Adjustment:                      $0.00
+Balance Due from Patient:               $3,200.00
+
+------------------------------------------------------------
+PROVIDER SIGNATURE
+------------------------------------------------------------
+Signature:    Dr. Robert Kim, MD, FAAOS
+Date:         03/28/2026
+Credentials:  Board Certified Orthopedic Surgery
+              Fellowship Trained, Adult Reconstruction
+
+PLEASE REMIT PAYMENT TO:
+New England Orthopedic Surgeons, PC
+P.O. Box 84210, Boston, MA 02284
+
+Questions? Call our billing department: (617) 555-0100
+============================================================

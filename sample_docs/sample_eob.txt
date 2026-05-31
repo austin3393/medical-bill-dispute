@@ -1,0 +1,13 @@
+EXPLANATION OF BENEFITS
+Patient: John Smith
+Date of Service: 03/15/2026
+Provider: Orthopedic Associates of Boston
+
+Procedure: Total Knee Arthroplasty (Bilateral) - CPT 27447
+Diagnosis: M17.11 (Primary osteoarthritis, right knee)
+Amount Billed: $45,000
+Insurance Paid: $42,600
+Patient Responsibility (per EOB): $340
+Amount Billed to Patient: $2,400
+
+Plan Type: PPO - In Network Provider

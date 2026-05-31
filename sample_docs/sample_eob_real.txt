@@ -1,0 +1,74 @@
+EXPLANATION OF BENEFITS
+=====================================================
+THIS IS NOT A BILL
+
+Statement Date:       April 2, 2026
+Document Number:      EOB-2026-0402-8841
+Member ID:            XEA900112233
+Group Number:         GRP-44821
+
+MEMBER INFORMATION
+Patient Name:         Johnson, Mary
+Member Name:          Johnson, Mary
+Date of Birth:        08/14/1961
+Address:              88 Birchwood Lane, Newton, MA 02458
+
+INSURANCE PLAN INFORMATION
+Plan Name:            BlueCross BlueShield of Massachusetts PPO Select
+Plan Type:            PPO
+Group Name:           Acme Corporation Employee Health Plan
+Customer Service:     1-800-262-2583
+
+CLAIM INFORMATION
+Claim Number:         CLM-2026-03-991827
+Date of Service:      March 18, 2026
+Date Received:        March 25, 2026
+Date Paid:            April 1, 2026
+Provider:             New England Orthopedic Surgeons, PC
+Provider Status:      IN-NETWORK
+Facility:             Newton-Wellesley Hospital
+Facility Status:      IN-NETWORK
+
+-----------------------------------------------------
+CLAIM DETAIL
+-----------------------------------------------------
+
+Line  Service Description          Date        Status   Provider    Allowed     Copay   Deductible  Coinsurance  Paid by      You
+No.                                                      Charge      Charge                                       Insurer      Owe
+----  ---------------------------  ----------  -------  ----------  ----------  ------  ----------  -----------  ----------   -------
+1     Surgical Procedure           03/18/2026  Paid     $35,800.00  $29,400.00  $0.00   $0.00       $0.00        $28,812.00   $588.00
+2     Anesthesia Services          03/18/2026  Paid      $4,200.00   $3,150.00  $0.00   $0.00       $0.00         $3,087.00    $63.00
+3     Surgical Supplies            03/18/2026  Paid      $1,960.00   $1,470.00  $0.00   $0.00       $0.00         $1,470.00     $0.00
+4     Recovery Room                03/18/2026  Paid        $890.00     $712.00  $0.00   $0.00       $0.00           $712.00     $0.00
+
+                                                         ----------  ----------  ------  ----------  -----------  ----------   -------
+TOTALS                                                   $42,850.00  $34,732.00  $0.00   $0.00       $0.00        $34,081.00   $651.00
+
+-----------------------------------------------------
+YOUR RESPONSIBILITY SUMMARY
+-----------------------------------------------------
+Total Provider Charges:                $42,850.00
+Total Plan Discounts (Network):         $8,118.00
+Total Paid by Your Plan:               $34,081.00
+Total You Owe (per this EOB):             $651.00
+
+-----------------------------------------------------
+AMOUNT BILLED TO PATIENT BY PROVIDER:  $3,200.00
+-----------------------------------------------------
+
+Remark Codes:
+  PDC - Billed amount exceeds maximum allowed under your plan contract.
+        Payment reflects the allowed amount only.
+
+APPEALS INFORMATION
+If you disagree with this determination, you have the right to appeal.
+Contact Member Services at 1-800-262-2583 within 180 days of this notice.
+You may also submit a written appeal to:
+  BCBS MA Appeals Department
+  P.O. Box 9999, Boston, MA 02205
+
+=====================================================
+THIS IS NOT A BILL. You may receive a separate bill
+from your provider. Compare any bill you receive to
+this EOB to ensure amounts match.
+=====================================================
